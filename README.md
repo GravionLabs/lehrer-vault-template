@@ -1,16 +1,16 @@
-# Lehrer-Vault (Template)
+# Lehrer-Vault-Template (stillgelegt)
 
-Template-Repository für einen Notiz-Vault einer Lehrkraft: Unterrichtsreihen und Stunden planen, Arbeitsblätter und Übungen in mehreren Niveaus erstellen, Klassenarbeiten mit Erwartungshorizont vorbereiten.
+Dieses Template ist stillgelegt und archiviert. Einen neuen Vault legt man mit [Nixe](https://github.com/GravionLabs/nixe) an: „Neuer Vault…“ mit dem Profil **Lehrkraft**.
 
-**Stand:** Das Repository ist angelegt, der Inhalt folgt. Er entsteht mit `/vault-setup teacher` aus der Skill-Gruppe `teach` von [GravionLabs/skills](https://github.com/GravionLabs/skills) (Feature GravionLabs/skills#1528, dieses Repository: GravionLabs/skills#1539).
+Im Terminal, in einem leeren Git-Repository (Nixe ab 1.26.0 muss installiert sein):
 
-## Geplant
+```bash
+npx skills add GravionLabs/nixe --skill vault-setup -y
+```
 
-- `.nixe/config.json` mit den Ordnerrollen, Profildatei der Lehrkraft, Vorlagen für Stunde, Arbeitsblatt und Klassenarbeit
-- `CLAUDE.md` mit den Regeln des Vaults
-- die installierten Skills mit `skills-lock.json`, aktualisierbar mit `/vault-setup update`
+danach `/vault-setup teacher` im Agenten.
 
 ## Wichtig
 
-- Ein Vault aus diesem Template bleibt privat, sobald Unterrichtsmaterial darin liegt.
+- Der Vault bleibt privat, sobald Unterrichtsmaterial darin liegt.
 - Keine Namen, Noten oder Diagnosen von Schülerinnen und Schülern im Vault. Lerngruppen werden nur als Gruppe beschrieben.
